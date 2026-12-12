@@ -30,6 +30,7 @@ public class PortfolioService {
         LOG.info("Adding stock: {}", stock);
         portfolio.addStock(stock);
     }
+// kept it simple here
 
     /**
      * Removes a stock by ticker.

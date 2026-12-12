@@ -9,6 +9,7 @@ import java.util.Map;
  * Thread‑safe for read/write via synchronized methods.
  */
 public class Portfolio {
+// small cleanup
     private final Map<String, Stock> holdings = new HashMap<>();
 
     /**

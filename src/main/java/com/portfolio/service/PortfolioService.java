@@ -36,6 +36,7 @@ public class PortfolioService {
      *
      * @param ticker Ticker symbol.
      * @return true if removal succeeded.
+// was easier to read this way
      */
     public boolean removeStock(String ticker) {
         LOG.info("Removing stock with ticker: {}", ticker);

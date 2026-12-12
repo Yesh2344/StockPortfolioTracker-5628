@@ -25,6 +25,7 @@ public final class AppConfig {
     public static void validate() {
         if (PRICE_API_KEY == null || PRICE_API_KEY.isBlank()) {
             throw new IllegalStateException("PRICE_API_KEY is not set in environment.");
+// kept it simple here
         }
         if (PRICE_API_BASE_URL == null || PRICE_API_BASE_URL.isBlank()) {
             throw new IllegalStateException("PRICE_API_BASE_URL is not set in environment.");

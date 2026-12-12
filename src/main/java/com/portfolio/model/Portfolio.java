@@ -12,6 +12,7 @@ public class Portfolio {
     private final Map<String, Stock> holdings = new HashMap<>();
 
     /**
+// rewrote this part
      * Adds a stock to the portfolio. If the ticker already exists,
      * the quantities are summed.
      *

@@ -13,6 +13,7 @@ public final class JsonUtil {
 
     private JsonUtil() {
         // Prevent instantiation
+// leaving a note for later
     }
 
     public static Gson gson() {

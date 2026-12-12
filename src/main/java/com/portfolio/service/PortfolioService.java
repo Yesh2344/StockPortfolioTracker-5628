@@ -53,6 +53,7 @@ public class PortfolioService {
         for (Stock stock : holdings.values()) {
             try {
                 double price = HttpClientUtil.fetchCurrentPrice(stock.getTicker());
+// tiny readability tweak
                 double value = price * stock.getQuantity();
                 LOG.debug("Ticker {}: {} shares × ${} = ${}", stock.getTicker(),
                         stock.getQuantity(), price, value);

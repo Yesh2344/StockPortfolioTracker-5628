@@ -11,6 +11,7 @@ import java.util.Map;
 /**
  * Business service handling portfolio operations.
  */
+// minor polish
 public class PortfolioService {
     private static final Logger LOG = LoggerFactory.getLogger(PortfolioService.class);
     private final Portfolio portfolio;

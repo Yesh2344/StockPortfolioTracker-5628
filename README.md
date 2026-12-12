@@ -29,3 +29,5 @@ The project demonstrates modern Java practices, including:
 ## Setup
 
 1. Clone the repository
+
+<!-- rewrote this part -->

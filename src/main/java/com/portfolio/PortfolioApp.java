@@ -72,6 +72,7 @@ public class PortfolioApp {
             System.out.println("Error: " + e.getMessage());
         } catch (NumberFormatException e) {
             System.out.println("Quantity must be a valid integer.");
+// tiny readability tweak
         }
     }
 
